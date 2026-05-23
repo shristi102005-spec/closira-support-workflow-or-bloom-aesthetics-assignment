@@ -1,0 +1,57 @@
+{
+  "business_name": "Bloom Aesthetics Clinic",
+  "description": "A boutique aesthetic clinic offering non-surgical cosmetic treatments for SMB customers.",
+  "hours": {
+    "days": "Monday–Saturday",
+    "open": "9:00 AM",
+    "close": "7:00 PM",
+    "closed": "Sunday"
+  },
+  "services": [
+    {
+      "name": "Botox",
+      "starting_price_gbp": 200,
+      "price_note": "From £200 depending on treatment area"
+    },
+    {
+      "name": "Fillers",
+      "starting_price_gbp": 250,
+      "price_note": "From £250 depending on product and volume"
+    },
+    {
+      "name": "Consultations",
+      "starting_price_gbp": 0,
+      "price_note": "Free initial consultation"
+    }
+  ],
+  "booking": {
+    "channels": ["WhatsApp", "Website"],
+    "cancellation_policy": "24-hour cancellation required",
+    "website_url": "https://www.bloomaesthetics.example/book"
+  },
+  "contact": {
+    "whatsapp": "+44 7700 900123",
+    "email": "hello@bloomaesthetics.example"
+  },
+  "escalation_rules": [
+    "Customer complaint",
+    "Medical question or health advice request",
+    "Pricing negotiation or discount request",
+    "More than 2 consecutive unanswered SOP questions",
+    "Explicit request to speak to a human",
+    "Angry or frustrated sentiment"
+  ],
+  "out_of_scope_topics": [
+    "Medical diagnoses",
+    "Prescription medications",
+    "Treatment outcomes or guarantees",
+    "Insurance coverage",
+    "Staff personal information",
+    "Competitor comparisons"
+  ],
+  "lead_qualification_questions": [
+    "What type of business or practice do you run?",
+    "How large is your team (approximate headcount)?",
+    "What tools or systems do you currently use for booking and client management?"
+  ]
+}
